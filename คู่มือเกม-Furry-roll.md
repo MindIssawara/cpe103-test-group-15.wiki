@@ -20,6 +20,8 @@
 <p align="center"><br /><img src="https://www.pic2free.com/uploads/20220927/caea0a338cafe2025bf5c5f96849e0fe6fc88ae5.png" width="500" >
 <br /> ภาพหน้าสรุปคะแนน </p> <br />
 <h3><b>[link เกม](https://scratch.mit.edu/projects/734799390)</b></h3>
+<a href="https://scratch.mit.edu/projects/734799390">กดที่นี่เพื่อไปยัง link เกม</a>
+
  <table>
 <h3><b>คณะผู้จัดทำ</b></h3>
 <tr>
