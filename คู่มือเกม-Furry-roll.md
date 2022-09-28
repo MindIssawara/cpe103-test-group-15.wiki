@@ -19,7 +19,7 @@
 &nbsp; - ตัวเกมจะนำดาวที่เก็บได้ทั้งหมดมาคิดเป็นร้อยละเทียบกับดาวทั้งหมดที่มีในเกมสรุปออกมาในรูปแบบของใบเกรด และตัดออกมาเป็นเกรด A B C D และ F ตามเกณฑ์คะแนนที่ได้
 <p align="center"><br /><img src="https://www.pic2free.com/uploads/20220927/caea0a338cafe2025bf5c5f96849e0fe6fc88ae5.png" width="500" >
 <br /> ภาพหน้าสรุปคะแนน </p> <br />
-<h3><b>[กดที่นี่เพื่อไปที่ link เกม](https://scratch.mit.edu/projects/734799390)</b></h3>
+<h3><b>[link เกม](https://scratch.mit.edu/projects/734799390)</b></h3>
  <table>
 <h3><b>คณะผู้จัดทำ</b></h3>
 <tr>
